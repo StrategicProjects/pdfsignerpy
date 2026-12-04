@@ -16,7 +16,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest]
+        # ubuntu-24.04, not ubuntu-latest: the 26.04 image has no Python 3.9
+        os: [ubuntu-24.04, macos-latest]
         python-version: ["3.9", "3.12"]
     steps:
       - uses: actions/checkout@v4
